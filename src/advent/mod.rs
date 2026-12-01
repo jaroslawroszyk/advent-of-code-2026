@@ -3,4 +3,4 @@
 use crate::macros::*;
 use crate::puzzle::*;
 
-modules!(day01);
+pub mod day01;

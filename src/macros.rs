@@ -63,10 +63,3 @@ macro_rules! queue {
     }};
 }
 pub(crate) use queue;
-
-macro_rules! modules {
-    ($($m: ident),*) => {$(
-        pub mod $m;
-    )*};
-}
-pub(crate) use modules;
