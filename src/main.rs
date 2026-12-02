@@ -5,7 +5,7 @@ use clap::Parser;
 #[derive(Parser)]
 #[command(about)]
 struct Args {
-    #[arg(value_parser = clap::value_parser!(u8).range(1..=25))]
+    #[arg(value_parser = clap::value_parser!(u8).range(1..=12))]
     day: u8,
 }
 
