@@ -24,5 +24,5 @@ macro_rules! advent_tests {
 advent_tests! {
     day01: ("186276", "193050"),
     day02: ("16", "32"),
-    day03: ("foo", "foo"),
+    day03: ("91", "196"),
 }
