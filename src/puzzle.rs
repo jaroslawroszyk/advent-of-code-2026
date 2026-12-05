@@ -10,6 +10,7 @@ pub fn dispatch(day: u8) -> Box<dyn Puzzle> {
         1 => Box::new(day01::Day01),
         2 => Box::new(day02::Day02),
         3 => Box::new(day03::Day03),
+        4 => Box::new(day04::Day04),
         _ => unimplemented!("day {day} is not solved yet"),
     }
 }
